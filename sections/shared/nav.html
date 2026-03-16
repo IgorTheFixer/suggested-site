@@ -1,0 +1,77 @@
+<header class="siteHeader">
+  <!-- TOP BAR -->
+  <div class="topBar">
+    <div class="container topBarInner">
+      
+      <a class="brand" href="index.html">
+        <img class="siteLogo" src="assets/images/loyola-university-new-orleans-logo-svg-vector.svg" alt="Loyola University New Orleans">
+        <div class="brandText">
+          <span class="brandTitle">Peter Callais Institute for Business Analytics</span>
+          <span class="brandSub">Loyola University New Orleans</span>
+        </div>
+      </a>
+
+      <div class="topActions">
+        <a class="topLink" href="watch-live.html">Watch Live</a>
+        <a class="topBtn" href="about.html#contact">Contact</a>
+
+        <button class="menuBtn" id="menuBtn" aria-expanded="false" aria-controls="mobileMenu">
+          Menu ☰
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN NAV -->
+  <nav class="mainNav">
+    <div class="container navInner">
+      <ul class="navLinks">
+        <li><a href="index.html#about">About</a></li>
+
+        <li class="dropdown">
+          <button class="dropBtn" type="button" data-dropdown="studentsMenu">Students ▾</button>
+          <div class="dropMenu" id="studentsMenu">
+            <a href="students.html">Overview</a>
+            <a href="students.html#major">Major / Double Major</a>
+            <a href="students.html#competitions">Competitions</a>
+            <a href="data-science-education.html">Data Science Education</a>
+          </div>
+        </li>
+
+        <li class="dropdown">
+          <button class="dropBtn" type="button" data-dropdown="industryMenu">Industry ▾</button>
+          <div class="dropMenu" id="industryMenu">
+            <a href="industry.html#ai">AI for Industry</a>
+            <a href="industry.html#partnerships">Partnerships</a>
+          </div>
+        </li>
+
+        <li><a href="services.html">Services</a></li>
+        <li><a href="researchers.html">Researchers</a></li>
+        <li><a href="databank.html">Databank</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="news.html">News</a></li>
+      </ul>
+
+      <div class="searchWrap">
+        <input class="searchInput" type="search" placeholder="Search (placeholder)" />
+      </div>
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div class="mobileMenu" id="mobileMenu" hidden>
+      <div class="container mobileInner">
+        <a href="index.html#about">About</a>
+        <a href="students.html">Students</a>
+        <a href="data-science-education.html">Data Science Education</a>
+        <a href="industry.html">Industry</a>
+        <a href="services.html">Services</a>
+        <a href="researchers.html">Researchers</a>
+        <a href="databank.html">Databank</a>
+        <a href="events.html">Events</a>
+        <a href="news.html">News</a>
+        <a href="watch-live.html">Watch Live</a>
+      </div>
+    </div>
+  </nav>
+</header>
